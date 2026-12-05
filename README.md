@@ -1,7 +1,7 @@
 # Exp-5--Record-Implementation-of-Filters
-# Reg no:212224040243
+# Reg no:212224040295
 
-# Name: Prasanth T
+# Name: SANTHOSHKUMAR.P
 
 ## Image Smoothing and Sharpening Using OpenCV
 
